@@ -22,6 +22,11 @@ public:
     void SetSustain(float level);
     void SetRelease(float ms);
 
+    float GetAttack() const { return m_attackTime; }
+    float GetDecay() const { return m_decayTime; }
+    float GetSustain() const { return m_sustainLevel; }
+    float GetRelease() const { return m_releaseTime; }
+
     float Process(void);
 
     bool IsActive(void) const { return m_state != State::Idle; }

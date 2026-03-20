@@ -76,10 +76,54 @@ public:
 	void SetGlideTime(float time);
 	void SetVelocityToVolume(float scale){ m_velocityAmpScale = scale; }
 	void SetVelocityToFilter(float scale){ m_velocityFilterScale = scale; }
-		
+	
 	bool IsActive() const;
 	bool IsReleased();
 	bool HasKey(unsigned note) const;
+	
+	// Getter methods
+	float GetCoarse(unsigned osc) const { return m_coarse[osc]; }
+	float GetFine(unsigned osc) const { return m_fine[osc]; }
+	bool GetWaveformSaw(unsigned osc) const { return m_waveformSaw[osc]; }
+	bool GetWaveformSquare(unsigned osc) const { return m_waveformSquare[osc]; }
+	bool GetWaveformTri() const { return m_waveformTri; }
+	float GetPulseWidth(unsigned osc) const { return m_pulseWidth[osc]; }
+	float GetOscVol(unsigned osc) const { return m_oscVol[osc]; }
+	bool GetOsc2KbdTrk() const { return m_osc2Kbd != 0; }
+	bool GetOsc2LowFreq() const { return m_osc2Low != 0; }
+	bool GetOsc1Sync() const { return m_osc1Sync; }
+	
+	float GetCutoff() const { return m_filCutoff; }
+	float GetResonance() const { return m_filRes; }
+	float GetFilterEnvAmt() const { return m_filEnvAmt; }
+	float GetFilterKbdTrk() const { return m_filKbdTrkAmt; }
+	
+	float GetLfoFreq() const { return m_lfoFreq; }
+	bool GetLfoWaveSaw() const { return m_lfoWaveSaw; }
+	bool GetLfoWaveSquare() const { return m_lfoWaveSquare; }
+	bool GetLfoWaveTri() const { return m_lfoWaveTri; }
+	bool GetLfoFm(unsigned osc) const { return m_lfoFm[osc] > 0.0f; }
+	bool GetPulseWidthModulation(unsigned osc) const { return m_lfoPwm[osc] > 0.0f; }
+	bool GetLfoFilter() const { return m_lfoFilter > 0.0f; }
+	bool GetLfoAmp() const { return m_lfoAmp > 0.0f; }
+	float GetLfoMix() const { return m_lfoMix; }
+	
+	bool GetPolyModFreq() const { return m_polyModFreq != 0; }
+	bool GetPolyModPw() const { return m_polyModPw != 0; }
+	bool GetPolyModFil() const { return m_polyModFil != 0; }
+	float GetPolyModOsc2() const { return m_polyModOsc2; }
+	float GetPolyModFilEnv() const { return m_polyModFilEnv; }
+	
+	float GetEnv(unsigned param) const;
+	
+	float GetNoiseVol() const { return m_noiseVol; }
+	
+	float GetModWheel() const { return m_modWheel; }
+	float GetVolume() const { return m_volume; }
+	float GetGain() const { return m_gain; }
+	float GetGlideTime() const;
+	float GetVelocityToVolume() const { return m_velocityAmpScale; }
+	float GetVelocityToFilter() const { return m_velocityFilterScale; }
 	
 	float GetVolumeEnvAmplitude(void) { return m_envVol; }
 	unsigned GetNote(void) { return m_note; }

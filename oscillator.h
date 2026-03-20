@@ -25,6 +25,7 @@ public:
 	
 	void SetGlideTime(float time);
 	void SetCurrentFrequency(float freq){ m_currentFrequency = freq; m_targetFrequency = freq; }
+float GetGlideTime() const { return m_glideTime; }
 
 	float GetSync(void) { return m_sync; }
 	void SetSync(bool sync) { m_sync = sync; }

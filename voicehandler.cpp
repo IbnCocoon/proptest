@@ -676,6 +676,259 @@ void CVoiceHandler::SetDelayMixR(float mix)
 }
 
 
+//////////////////////////
+//              Getter Methods  //
+//////////////////////////
+
+// Oscillator parameters
+float CVoiceHandler::GetCoarse(unsigned osc) const
+{
+        return m_voices[0].GetCoarse(osc);
+}
+
+float CVoiceHandler::GetFine(unsigned osc) const
+{
+        return m_fine[osc];
+}
+
+bool CVoiceHandler::GetWaveformSaw(unsigned osc) const
+{
+        return m_voices[0].GetWaveformSaw(osc);
+}
+
+bool CVoiceHandler::GetWaveformSquare(unsigned osc) const
+{
+        return m_voices[0].GetWaveformSquare(osc);
+}
+
+bool CVoiceHandler::GetWaveformTri() const
+{
+        return m_voices[0].GetWaveformTri();
+}
+
+float CVoiceHandler::GetPulseWidth(unsigned osc) const
+{
+        return m_voices[0].GetPulseWidth(osc);
+}
+
+float CVoiceHandler::GetOscVol(unsigned osc) const
+{
+        return m_voices[0].GetOscVol(osc);
+}
+
+bool CVoiceHandler::GetOsc2KbdTrk() const
+{
+        return m_voices[0].GetOsc2KbdTrk();
+}
+
+bool CVoiceHandler::GetOsc2LowFreq() const
+{
+        return m_voices[0].GetOsc2LowFreq();
+}
+
+bool CVoiceHandler::GetOsc1Sync() const
+{
+        return m_voices[0].GetOsc1Sync();
+}
+
+// Filter Parameters
+float CVoiceHandler::GetCutoff() const
+{
+        return m_voices[0].GetCutoff();
+}
+
+float CVoiceHandler::GetResonance() const
+{
+        return m_voices[0].GetResonance();
+}
+
+float CVoiceHandler::GetEnvAmt() const
+{
+        return m_voices[0].GetFilterEnvAmt();
+}
+
+float CVoiceHandler::GetKbdTrk() const
+{
+        return m_voices[0].GetFilterKbdTrk();
+}
+
+// Lfo Parameters
+float CVoiceHandler::GetLfoFreq() const
+{
+        return m_voices[0].GetLfoFreq();
+}
+
+bool CVoiceHandler::GetLfoWaveSaw() const
+{
+        return m_voices[0].GetLfoWaveSaw();
+}
+
+bool CVoiceHandler::GetLfoWaveSquare() const
+{
+        return m_voices[0].GetLfoWaveSquare();
+}
+
+bool CVoiceHandler::GetLfoWaveTri() const
+{
+        return m_voices[0].GetLfoWaveTri();
+}
+
+bool CVoiceHandler::GetLfoFm(unsigned osc) const
+{
+        return m_voices[0].GetLfoFm(osc);
+}
+
+bool CVoiceHandler::GetPulseWidthModulation(unsigned osc) const
+{
+        return m_voices[0].GetPulseWidthModulation(osc);
+}
+
+bool CVoiceHandler::GetLfoFilter() const
+{
+        return m_voices[0].GetLfoFilter();
+}
+
+bool CVoiceHandler::GetLfoAmp() const
+{
+        return m_voices[0].GetLfoAmp();
+}
+
+float CVoiceHandler::GetLfoMix() const
+{
+        return m_voices[0].GetLfoMix();
+}
+
+// PolyMod Parameters
+bool CVoiceHandler::GetPolyModFreq() const
+{
+        return m_voices[0].GetPolyModFreq();
+}
+
+bool CVoiceHandler::GetPolyModPw() const
+{
+        return m_voices[0].GetPolyModPw();
+}
+
+bool CVoiceHandler::GetPolyModFil() const
+{
+        return m_voices[0].GetPolyModFil();
+}
+
+float CVoiceHandler::GetPolyModOsc2() const
+{
+        return m_voices[0].GetPolyModOsc2();
+}
+
+float CVoiceHandler::GetPolyModFilEnv() const
+{
+        return m_voices[0].GetPolyModFilEnv();
+}
+
+// Envelope Parameters
+float CVoiceHandler::GetEnv(unsigned param) const
+{
+        return m_voices[0].GetEnv(param);
+}
+
+// Noise Parameters
+float CVoiceHandler::GetNoiseVol() const
+{
+        return m_voices[0].GetNoiseVol();
+}
+
+// General Parameters
+float CVoiceHandler::GetModWheel() const
+{
+        return m_voices[0].GetModWheel();
+}
+
+unsigned CVoiceHandler::GetUnisonVoices() const
+{
+        return m_unisonVoices;
+}
+
+bool CVoiceHandler::GetUnison() const
+{
+        return m_unison;
+}
+
+float CVoiceHandler::GetUnisonSpread() const
+{
+        return m_spread;
+}
+
+float CVoiceHandler::GetGlideTime() const
+{
+        return m_voices[0].GetGlideTime();
+}
+
+bool CVoiceHandler::GetLegato() const
+{
+        return m_legato;
+}
+
+float CVoiceHandler::GetGain() const
+{
+        return m_voices[0].GetGain();
+}
+
+float CVoiceHandler::GetVelocityToVolume() const
+{
+        return m_voices[0].GetVelocityToVolume();
+}
+
+float CVoiceHandler::GetVelocityToFilter() const
+{
+        return m_voices[0].GetVelocityToFilter();
+}
+
+bool CVoiceHandler::GetSustainPedal() const
+{
+        return m_sustain;
+}
+
+// Fx Parameters
+bool CVoiceHandler::GetChorusI() const
+{
+        return m_chorusI;
+}
+
+bool CVoiceHandler::GetChorusII() const
+{
+        return m_chorusII;
+}
+
+float CVoiceHandler::GetDelayTimeL() const
+{
+        return m_pDelay->GetDelayTimeL();
+}
+
+float CVoiceHandler::GetDelayTimeR() const
+{
+        return m_pDelay->GetDelayTimeR();
+}
+
+float CVoiceHandler::GetDelayFeedbackL() const
+{
+        return m_pDelay->GetFeedbackL();
+}
+
+float CVoiceHandler::GetDelayFeedbackR() const
+{
+        return m_pDelay->GetFeedbackR();
+}
+
+float CVoiceHandler::GetDelayMixL() const
+{
+        return m_pDelay->GetMixL();
+}
+
+float CVoiceHandler::GetDelayMixR() const
+{
+        return m_pDelay->GetMixR();
+}
+
+
 
 
 unsigned CVoiceHandler::GetActiveVoiceCount() const
