@@ -104,6 +104,72 @@ public:
     void SetDelayMixL(float mix);
     void SetDelayMixR(float mix);
     
+    // Getter methods for all parameters
+    
+    // Oscillator parameters
+    float GetCoarse(unsigned osc) const;
+    float GetFine(unsigned osc) const;
+    bool GetWaveformSaw(unsigned osc) const;
+    bool GetWaveformSquare(unsigned osc) const;
+    bool GetWaveformTri() const;
+    float GetPulseWidth(unsigned osc) const;
+    float GetOscVol(unsigned osc) const;
+    bool GetOsc2KbdTrk() const;
+    bool GetOsc2LowFreq() const;
+    bool GetOsc1Sync() const;
+    
+    // Filter Parameters
+    float GetCutoff() const;
+    float GetResonance() const;
+    float GetEnvAmt() const;
+    float GetKbdTrk() const;
+    
+    // Lfo Parameters
+    float GetLfoFreq() const;
+    bool GetLfoWaveSaw() const;
+    bool GetLfoWaveSquare() const;
+    bool GetLfoWaveTri() const;
+    bool GetLfoFm(unsigned osc) const;
+    bool GetPulseWidthModulation(unsigned osc) const;
+    bool GetLfoFilter() const;
+    bool GetLfoAmp() const;
+    float GetLfoMix() const;
+    
+    // PolyMod Parameters
+    bool GetPolyModFreq() const;
+    bool GetPolyModPw() const;
+    bool GetPolyModFil() const;
+    float GetPolyModOsc2() const;
+    float GetPolyModFilEnv() const;
+    
+    // Envelope Parameters - returns value for specified param
+    float GetEnv(unsigned param) const;
+    
+    // Noise Parameters
+    float GetNoiseVol() const;
+    
+    // General Parameters
+    float GetModWheel() const;
+    unsigned GetUnisonVoices() const;
+    bool GetUnison() const;
+    float GetUnisonSpread() const;
+    float GetGlideTime() const;
+    bool GetLegato() const;
+    float GetGain() const;
+    float GetVelocityToVolume() const;
+    float GetVelocityToFilter() const;
+    bool GetSustainPedal() const;
+    
+    // Fx Parameters
+    bool GetChorusI() const;
+    bool GetChorusII() const;
+    float GetDelayTimeL() const;
+    float GetDelayTimeR() const;
+    float GetDelayFeedbackL() const;
+    float GetDelayFeedbackR() const;
+    float GetDelayMixL() const;
+    float GetDelayMixR() const;
+    
 	// Voice access for Synth:
 	// RenderVoice writes the specified voice's mono samples into pBuffer
 	float RenderVoice(unsigned index);
