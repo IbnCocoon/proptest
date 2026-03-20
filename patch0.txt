@@ -1,0 +1,79 @@
+# ============================================
+# LutSynth Patch File
+# Patch 0: Analog Bass
+# ============================================
+
+[info]
+name=Analog Bass
+author=LutSynth User
+version=1
+
+[osc1]
+# OSC1: Main oscillator
+coarse=12          # 0-24 maps to -12 to +12 semitones
+fine=64            # 0-127, 64 = center
+saw=1              # 0 or 1
+square=0           # 0 or 1
+pulsewidth=64      # 0-127, 64 = 50%
+volume=127         # 0-127
+
+[osc2]
+# OSC2: Sub oscillator (1 octave down)
+coarse=0           # -12 semitones
+fine=64
+saw=1
+square=0
+pulsewidth=64
+volume=80
+kbdtrack=1         # Follow keyboard
+lowfreq=0          # Normal mode
+sync=0             # No hard sync
+
+[filter]
+# Lowpass filter for bass character
+cutoff=30          # 0-127 -> 20Hz-20kHz
+resonance=40       # 0-127
+envamount=80       # 0-127
+kbdtrack=30        # 0-127
+
+[volenvelope]
+# Punchy amp envelope
+attack=5           # ms
+decay=200          # ms
+sustain=70         # 0-127
+release=300        # ms
+
+[filterenvelope]
+# Filter envelope for pluck
+attack=0           # ms
+decay=150          # ms
+sustain=20         # 0-127
+release=400        # ms
+
+[lfo]
+# Subtle vibrato
+frequency=20       # 0-127 -> 0.1-20Hz
+wavesaw=0
+wavesquare=0
+wavetri=1          # Triangle for smooth vibrato
+fm1=0              # No pitch mod on osc1
+fm2=10             # Slight vibrato on osc2
+pwm1=0
+pwm2=0
+filter=0
+amp=0
+
+[polymod]
+# Cross-modulation
+freq=0
+pulsewidth=0
+filter=0
+osc2amount=0
+filenvamount=0
+
+[noise]
+volume=0           # No noise for pure bass
+
+[global]
+glide=0            # No portamento
+gain=100           # Output level
